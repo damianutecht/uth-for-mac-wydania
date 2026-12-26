@@ -1,11 +1,12 @@
 {
- "wersja": "1.2",
- "build": 6,
- "plik": "UTH-for-Mac-1.2.dmg",
- "sha256": "0ecdfbbe8ac16746ecfaf4f4c8b83d2248074365843d694ab1caae8b86817bf1",
+ "wersja": "1.3",
+ "build": 10,
+ "plik": "UTH-for-Mac-1.3.dmg",
+ "sha256": "8a07afa28a74e2c77e89f5c372d06e5550e73a135ea75ad0a395dbc7345758d4",
  "macos": "14.0",
  "nowosci": [
-  "Program sam sprawdza, czy jest nowa wersja, i aktualizuje się jednym kliknięciem.",
-  "Podpowiedź, co zrobić, gdy macOS nie widzi zgody Dostępność."
+  "Switch pewniej oddaje urządzenia: czeka, aż drugi Mac będzie wolny.",
+  "Prośba drugiego Maca ma pierwszeństwo przed samodzielnym odbieraniem urządzeń.",
+  "Program nie zamyka się w połowie przenoszenia."
  ]
 }
