@@ -1,0 +1,11 @@
+{
+ "wersja": "1.2",
+ "build": 6,
+ "plik": "UTH-for-Mac-1.2.dmg",
+ "sha256": "0ecdfbbe8ac16746ecfaf4f4c8b83d2248074365843d694ab1caae8b86817bf1",
+ "macos": "14.0",
+ "nowosci": [
+  "Program sam sprawdza, czy jest nowa wersja, i aktualizuje się jednym kliknięciem.",
+  "Podpowiedź, co zrobić, gdy macOS nie widzi zgody Dostępność."
+ ]
+}
