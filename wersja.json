@@ -1,11 +1,16 @@
 {
- "wersja": "1.3.1",
- "build": 11,
- "plik": "UTH-for-Mac-1.3.1.dmg",
- "sha256": "952fd03fd49e667f85aa7334cdfe6e3b9445314dde429e59fbcb3ff2ab61a6a8",
+ "wersja": "2.0",
+ "build": 14,
+ "plik": "UTH-for-Mac-2.0.dmg",
+ "sha256": "0086a9fc60d7283b9b7632f2efa58a246e7e5e89e7570adedf535507704e0a99",
  "macos": "14.0",
  "nowosci": [
-  "Mysz Magic dostaje więcej czasu na przejście między Makami.",
-  "Po nieudanej próbie tylko jeden Mac odbiera urządzenie."
+  "Nowy wygląd całego programu: srebro i grafit.",
+  "Schowek: kopiujesz na jednym Macu, wklejasz na drugim.",
+  "Remote Control: konta Claude pracujące na tym Macu.",
+  "Sam wybierasz, który sprzęt udostępniasz.",
+  "Ostry obraz od razu po połączeniu i wybór wielkości tekstu.",
+  "Po wyjęciu kabla obraz przechodzi na Wi-Fi albo sprzęt wraca do gospodarza.",
+  "Szybsze przenoszenie klawiatury i myszy."
  ]
 }
