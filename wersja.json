@@ -1,12 +1,12 @@
 {
- "wersja": "2.3",
- "build": 23,
- "plik": "UTH-for-Mac-2.3.dmg",
- "sha256": "505406b3816f6cfdfb780de828c3ae31d7a71e01185aa600537bab5ca85f785d",
+ "wersja": "2.4",
+ "build": 24,
+ "plik": "UTH-for-Mac-2.4.dmg",
+ "sha256": "5438495f2dbd53af7093660a2c2b98e2321fc19a2cc647b853b1959ab3b61a3e",
  "macos": "14.0",
  "nowosci": [
-  "Strażnik internetu: gdy zwolni albo zniknie, powie, czy winny jest router, wzmacniacz czy operator.",
-  "Porządek na Macu: co zajmuje miejsce i co zwalnia komputer. Do Kosza trafia tylko to, co zaznaczysz.",
-  "Bateria tego Maca obok baterii klawiatury i myszy."
+  "Tanam AI przyjmuje polecenia. Napisz na przykład „daj mi klawiaturę” albo „czemu wolno działa Wi-Fi”.",
+  "Pole jest pod kryształem, w panelu na górnej belce i pod skrótem ⌘K.",
+  "Polecenia rozumie sam program. Nic nie wychodzi do internetu."
  ]
 }
