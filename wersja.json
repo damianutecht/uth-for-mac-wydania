@@ -1,13 +1,12 @@
 {
- "wersja": "2.1",
- "build": 21,
- "plik": "UTH-for-Mac-2.1.dmg",
- "sha256": "0f50d9246410fcd305df8c3d5ddaf13acf6b0dd5098672b2a3be9e134027e2fc",
+ "wersja": "2.2",
+ "build": 22,
+ "plik": "UTH-for-Mac-2.2.dmg",
+ "sha256": "907e1f85596e4fb02f1d65639e379d9951bcc0d5b8db22f9c3a04992f556f377",
  "macos": "14.0",
  "nowosci": [
-  "Sceny biurka: jedno kliknięcie ustawia sprzęt, tekst, programy i dźwięk. „Cofnij” przywraca poprzedni układ.",
-  "Własne sceny oraz włączanie po podłączeniu kabla, o godzinie albo po zamknięciu klapy.",
-  "⌃⌥⌘Z zabiera cały sprzęt na ten Mac bez otwierania okna.",
-  "Tanam AI z góry mówi, ile potrwa przenoszenie, i ostrzega przed słabą baterią."
+  "Pliki między Makami: upuść plik albo folder na ikonę drugiego Maca, a trafi tam do folderu Pobrane.",
+  "Historia Schowka: 20 ostatnich rzeczy z obu Maków. ⌃⌥⌘V otwiera ją w każdym programie.",
+  "Hasła oznaczone jako poufne nie trafiają do historii ani na drugiego Maca."
  ]
 }
