@@ -1,12 +1,10 @@
 {
- "wersja": "2.4",
- "build": 24,
- "plik": "UTH-for-Mac-2.4.dmg",
- "sha256": "5438495f2dbd53af7093660a2c2b98e2321fc19a2cc647b853b1959ab3b61a3e",
+ "wersja": "2.4.1",
+ "build": 25,
+ "plik": "UTH-for-Mac-2.4.1.dmg",
+ "sha256": "e8feed1e66f3a76cdd3f7e3f8ddc3d7d7421b873d0cb36c96736c549e543d7df",
  "macos": "14.0",
  "nowosci": [
-  "Tanam AI przyjmuje polecenia. Napisz na przykład „daj mi klawiaturę” albo „czemu wolno działa Wi-Fi”.",
-  "Pole jest pod kryształem, w panelu na górnej belce i pod skrótem ⌘K.",
-  "Polecenia rozumie sam program. Nic nie wychodzi do internetu."
+  "Poprawki po próbach na MacBooku: czytelna lista „Co zwalnia Maca” i mniej pytań do macOS w tle."
  ]
 }

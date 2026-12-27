@@ -2,7 +2,7 @@
 
 Cztery moduły w jednym programie: **Switch** przenosi monitor, klawiaturę i myszkę między Makami, **Schowek** pozwala skopiować na jednym Macu i wkleić na drugim, **WiFi** mierzy sieć i mówi, co poprawić, a **Remote Control** pokazuje konta Claude pracujące na tym Macu.
 
-**[Pobierz UTH for Mac 2.4](https://github.com/damianutecht/uth-for-mac-wydania/raw/main/UTH-for-Mac.dmg)** (macOS 14 lub nowszy)
+**[Pobierz UTH for Mac 2.4.1](https://github.com/damianutecht/uth-for-mac-wydania/raw/main/UTH-for-Mac.dmg)** (macOS 14 lub nowszy)
 
 ## Instalacja
 
