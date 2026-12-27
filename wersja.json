@@ -1,16 +1,14 @@
 {
- "wersja": "2.0",
- "build": 14,
- "plik": "UTH-for-Mac-2.0.dmg",
- "sha256": "0086a9fc60d7283b9b7632f2efa58a246e7e5e89e7570adedf535507704e0a99",
+ "wersja": "2.0.1",
+ "build": 16,
+ "plik": "UTH-for-Mac-2.0.1.dmg",
+ "sha256": "2fce8c59db89b7b23efcc16d49d2e288d1f5bc17c0dc0ee4b1879dd17c8a3002",
  "macos": "14.0",
  "nowosci": [
-  "Nowy wygląd całego programu: srebro i grafit.",
-  "Schowek: kopiujesz na jednym Macu, wklejasz na drugim.",
-  "Remote Control: konta Claude pracujące na tym Macu.",
-  "Sam wybierasz, który sprzęt udostępniasz.",
-  "Ostry obraz od razu po połączeniu i wybór wielkości tekstu.",
-  "Po wyjęciu kabla obraz przechodzi na Wi-Fi albo sprzęt wraca do gospodarza.",
-  "Szybsze przenoszenie klawiatury i myszy."
+  "Switch: zerwane połączenie, na przykład po wyjęciu kabla, nie gubi już sprzętu.",
+  "Przed wyłączeniem albo restartem Mac zabiera swoją klawiaturę i mysz z drugiego Maca.",
+  "Po awarii w połowie przenoszenia program sam odzyskuje sprzęt.",
+  "„Zapomnij” najpierw oddaje sprzęt właścicielowi.",
+  "Switch poprawnie pokazuje połączenie kablem, a dziennik zapisuje też ekran."
  ]
 }
