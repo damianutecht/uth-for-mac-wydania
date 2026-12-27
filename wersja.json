@@ -1,14 +1,13 @@
 {
- "wersja": "2.0.1",
- "build": 16,
- "plik": "UTH-for-Mac-2.0.1.dmg",
- "sha256": "2fce8c59db89b7b23efcc16d49d2e288d1f5bc17c0dc0ee4b1879dd17c8a3002",
+ "wersja": "2.0.3",
+ "build": 18,
+ "plik": "UTH-for-Mac-2.0.3.dmg",
+ "sha256": "3ab71a6643c3da48823a29e0610864f7476f4f20fcf97dd8ee1b5f37d20fe140",
  "macos": "14.0",
  "nowosci": [
-  "Switch: zerwane połączenie, na przykład po wyjęciu kabla, nie gubi już sprzętu.",
-  "Przed wyłączeniem albo restartem Mac zabiera swoją klawiaturę i mysz z drugiego Maca.",
-  "Po awarii w połowie przenoszenia program sam odzyskuje sprzęt.",
-  "„Zapomnij” najpierw oddaje sprzęt właścicielowi.",
-  "Switch poprawnie pokazuje połączenie kablem, a dziennik zapisuje też ekran."
+  "Znak zapytania obok ustawień: instrukcja w obrazkach, krok po kroku, dla każdego modułu.",
+  "Instalator prowadzi przez moduły i zgody, a program sam przenosi się do folderu Aplikacje.",
+  "Przycisk „Przywróć sprzęt” na obu Makach: mysz albo klawiatura wraca na swojego Maca. Bez myszy: ⌃⌥⌘O.",
+  "Pszczoła Tanam AI przenosi sprzęt naturalnie i odkłada go dopiero, gdy naprawdę działa."
  ]
 }
