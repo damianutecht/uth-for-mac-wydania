@@ -1,13 +1,14 @@
 {
- "wersja": "2.0.4",
- "build": 19,
- "plik": "UTH-for-Mac-2.0.4.dmg",
- "sha256": "33be541a5b502f721efb3d1424091fb17614f424f8f603ff854a89d59e139521",
+ "wersja": "2.0.5",
+ "build": 20,
+ "plik": "UTH-for-Mac-2.0.5.dmg",
+ "sha256": "643216b5d257e98177f24b0ac30d51da92bfa1efa28ec61349746f23a0ca7783",
  "macos": "14.0",
  "nowosci": [
-  "Menu zwija się płynnie w lewo i zostawia wąski pasek przygaszonych ikon.",
+  "Zwinięte menu: najedź na ikonę WiFi, a obok wysunie się lista jej części.",
+  "Kropka na każdej ikonie pokazuje, czy moduł działa.",
+  "Program pamięta, czy menu zostało zwinięte.",
   "Chmurka Tanam AI ma szerokość menu i wychodzi dziubkiem ze swojej ikony.",
-  "Znak zapytania obok ustawień: instrukcja w obrazkach, krok po kroku, dla każdego modułu.",
-  "Przycisk „Przywróć sprzęt” na obu Makach. Bez myszy: ⌃⌥⌘O."
+  "Znak zapytania obok ustawień: instrukcja w obrazkach dla każdego modułu."
  ]
 }
