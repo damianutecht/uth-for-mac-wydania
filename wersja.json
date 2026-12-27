@@ -1,12 +1,12 @@
 {
- "wersja": "2.2",
- "build": 22,
- "plik": "UTH-for-Mac-2.2.dmg",
- "sha256": "907e1f85596e4fb02f1d65639e379d9951bcc0d5b8db22f9c3a04992f556f377",
+ "wersja": "2.3",
+ "build": 23,
+ "plik": "UTH-for-Mac-2.3.dmg",
+ "sha256": "505406b3816f6cfdfb780de828c3ae31d7a71e01185aa600537bab5ca85f785d",
  "macos": "14.0",
  "nowosci": [
-  "Pliki między Makami: upuść plik albo folder na ikonę drugiego Maca, a trafi tam do folderu Pobrane.",
-  "Historia Schowka: 20 ostatnich rzeczy z obu Maków. ⌃⌥⌘V otwiera ją w każdym programie.",
-  "Hasła oznaczone jako poufne nie trafiają do historii ani na drugiego Maca."
+  "Strażnik internetu: gdy zwolni albo zniknie, powie, czy winny jest router, wzmacniacz czy operator.",
+  "Porządek na Macu: co zajmuje miejsce i co zwalnia komputer. Do Kosza trafia tylko to, co zaznaczysz.",
+  "Bateria tego Maca obok baterii klawiatury i myszy."
  ]
 }
