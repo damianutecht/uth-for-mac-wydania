@@ -2,7 +2,7 @@
 
 Dwa moduły w jednym programie: **Switch** przenosi monitor, klawiaturę i myszkę między Makami, a **WiFi** mierzy sieć i mówi, co poprawić.
 
-**[Pobierz UTH for Mac 1.3.1](https://github.com/damianutecht/uth-for-mac-wydania/raw/main/UTH-for-Mac.dmg)** (macOS 14 lub nowszy)
+**[Pobierz UTH for Mac 2.0](https://github.com/damianutecht/uth-for-mac-wydania/raw/main/UTH-for-Mac.dmg)** (macOS 14 lub nowszy)
 
 ## Instalacja
 
