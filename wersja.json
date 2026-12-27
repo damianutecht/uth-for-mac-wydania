@@ -1,11 +1,11 @@
 {
- "wersja": "2.4.4",
- "build": 28,
- "plik": "UTH-for-Mac-2.4.4.dmg",
- "sha256": "01fe788d1ffd30e7709d853ed9d0c588b901d219d7d7d992c4cd8d0d0574c146",
+ "wersja": "2.4.5",
+ "build": 29,
+ "plik": "UTH-for-Mac-2.4.5.dmg",
+ "sha256": "4cb377e5d972f579053fd1e89e75ea2d376df565cbfe6b93d06431b63b3c8870",
  "macos": "14.0",
  "nowosci": [
-  "WiFi samo rozpoznaje, która sieć jest z routera, a która ze wzmacniacza, i poprawia stare pomyłki.",
-  "Na mapie widać całą ikonę wzmacniacza, a karty pokazują wszystkie sieci urządzenia."
+  "Klawiatura i mysz nie gubią się, gdy szybko zabierasz je z powrotem: UTH czeka, aż będą gotowe, i próbuje spokojniej.",
+  "Zaginiony sprzęt widać od razu, a dziennik mówi, co nie przeszło i dlaczego."
  ]
 }
