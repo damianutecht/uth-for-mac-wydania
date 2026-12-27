@@ -1,11 +1,12 @@
 {
- "wersja": "2.4.2",
- "build": 26,
- "plik": "UTH-for-Mac-2.4.2.dmg",
- "sha256": "00ca9b0a46fd30fbc37af14388f7ee53313112b1c5464950f87a3831c3652e85",
+ "wersja": "2.4.3",
+ "build": 27,
+ "plik": "UTH-for-Mac-2.4.3.dmg",
+ "sha256": "1f5b2e49f9b1e8faded73ea10b61ad88d4d1da652ffd010e9aeab5c901f46558",
  "macos": "14.0",
  "nowosci": [
-  "Remote Control działa z samą aplikacją Claude. Nie trzeba już osobno instalować Claude Code.",
-  "Czytelna lista „Co zwalnia Maca” i mniej pytań do macOS w tle."
+  "Mapa WiFi pokazuje też drugi router i wzmacniacze, z adresem i przyciskiem do ich strony.",
+  "Lista Urządzeń odświeża się sama, zawsze pokazuje adres i lepiej szuka na słabym Wi-Fi.",
+  "Remote Control działa z samą aplikacją Claude."
  ]
 }
