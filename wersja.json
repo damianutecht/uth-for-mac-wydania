@@ -1,13 +1,13 @@
 {
- "wersja": "2.0.3",
- "build": 18,
- "plik": "UTH-for-Mac-2.0.3.dmg",
- "sha256": "3ab71a6643c3da48823a29e0610864f7476f4f20fcf97dd8ee1b5f37d20fe140",
+ "wersja": "2.0.4",
+ "build": 19,
+ "plik": "UTH-for-Mac-2.0.4.dmg",
+ "sha256": "33be541a5b502f721efb3d1424091fb17614f424f8f603ff854a89d59e139521",
  "macos": "14.0",
  "nowosci": [
+  "Menu zwija się płynnie w lewo i zostawia wąski pasek przygaszonych ikon.",
+  "Chmurka Tanam AI ma szerokość menu i wychodzi dziubkiem ze swojej ikony.",
   "Znak zapytania obok ustawień: instrukcja w obrazkach, krok po kroku, dla każdego modułu.",
-  "Instalator prowadzi przez moduły i zgody, a program sam przenosi się do folderu Aplikacje.",
-  "Przycisk „Przywróć sprzęt” na obu Makach: mysz albo klawiatura wraca na swojego Maca. Bez myszy: ⌃⌥⌘O.",
-  "Pszczoła Tanam AI przenosi sprzęt naturalnie i odkłada go dopiero, gdy naprawdę działa."
+  "Przycisk „Przywróć sprzęt” na obu Makach. Bez myszy: ⌃⌥⌘O."
  ]
 }
