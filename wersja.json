@@ -1,14 +1,13 @@
 {
- "wersja": "2.0.5",
- "build": 20,
- "plik": "UTH-for-Mac-2.0.5.dmg",
- "sha256": "643216b5d257e98177f24b0ac30d51da92bfa1efa28ec61349746f23a0ca7783",
+ "wersja": "2.1",
+ "build": 21,
+ "plik": "UTH-for-Mac-2.1.dmg",
+ "sha256": "0f50d9246410fcd305df8c3d5ddaf13acf6b0dd5098672b2a3be9e134027e2fc",
  "macos": "14.0",
  "nowosci": [
-  "Zwinięte menu: najedź na ikonę WiFi, a obok wysunie się lista jej części.",
-  "Kropka na każdej ikonie pokazuje, czy moduł działa.",
-  "Program pamięta, czy menu zostało zwinięte.",
-  "Chmurka Tanam AI ma szerokość menu i wychodzi dziubkiem ze swojej ikony.",
-  "Znak zapytania obok ustawień: instrukcja w obrazkach dla każdego modułu."
+  "Sceny biurka: jedno kliknięcie ustawia sprzęt, tekst, programy i dźwięk. „Cofnij” przywraca poprzedni układ.",
+  "Własne sceny oraz włączanie po podłączeniu kabla, o godzinie albo po zamknięciu klapy.",
+  "⌃⌥⌘Z zabiera cały sprzęt na ten Mac bez otwierania okna.",
+  "Tanam AI z góry mówi, ile potrwa przenoszenie, i ostrzega przed słabą baterią."
  ]
 }
