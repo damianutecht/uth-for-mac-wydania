@@ -1,12 +1,11 @@
 {
- "wersja": "2.4.3",
- "build": 27,
- "plik": "UTH-for-Mac-2.4.3.dmg",
- "sha256": "1f5b2e49f9b1e8faded73ea10b61ad88d4d1da652ffd010e9aeab5c901f46558",
+ "wersja": "2.4.4",
+ "build": 28,
+ "plik": "UTH-for-Mac-2.4.4.dmg",
+ "sha256": "01fe788d1ffd30e7709d853ed9d0c588b901d219d7d7d992c4cd8d0d0574c146",
  "macos": "14.0",
  "nowosci": [
-  "Mapa WiFi pokazuje też drugi router i wzmacniacze, z adresem i przyciskiem do ich strony.",
-  "Lista Urządzeń odświeża się sama, zawsze pokazuje adres i lepiej szuka na słabym Wi-Fi.",
-  "Remote Control działa z samą aplikacją Claude."
+  "WiFi samo rozpoznaje, która sieć jest z routera, a która ze wzmacniacza, i poprawia stare pomyłki.",
+  "Na mapie widać całą ikonę wzmacniacza, a karty pokazują wszystkie sieci urządzenia."
  ]
 }
