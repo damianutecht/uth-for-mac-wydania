@@ -1,11 +1,14 @@
 {
- "wersja": "2.4.5",
- "build": 29,
- "plik": "UTH-for-Mac-2.4.5.dmg",
- "sha256": "4cb377e5d972f579053fd1e89e75ea2d376df565cbfe6b93d06431b63b3c8870",
+ "wersja": "2.5",
+ "build": 30,
+ "plik": "UTH-for-Mac-2.5.dmg",
+ "sha256": "bc3cfaaa6b3570162c01b5475bc5fce94fdf0eb2c23629cfe0d1e645be39cd7e",
  "macos": "14.0",
  "nowosci": [
-  "Klawiatura i mysz nie gubią się, gdy szybko zabierasz je z powrotem: UTH czeka, aż będą gotowe, i próbuje spokojniej.",
-  "Zaginiony sprzęt widać od razu, a dziennik mówi, co nie przeszło i dlaczego."
+  "Cały Switch jest w jednym oknie. Nie ma osobnego konfiguratora ani dawców i biorców: połącz dwa Maki kodem, a wspólny sprzęt ustali się sam.",
+  "Kod łączenia pokazuje się od razu na wierzchu na obu Makach, a gdy coś nie wyjdzie, widać dlaczego.",
+  "Kilka osób na jednym Macu: UTH działa u tej, która jest na ekranie. Nikt nie musi się wylogowywać, a przy komputerze widać nazwę konta.",
+  "Gdy jest nowa wersja, UTH czeka na aktualizację. Jedno kliknięcie i działa dalej, na wszystkich Makach w tej samej wersji.",
+  "UTH sam otwiera się po zalogowaniu i sam łączy się z drugim Makiem."
  ]
 }
