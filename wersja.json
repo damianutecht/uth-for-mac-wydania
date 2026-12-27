@@ -1,10 +1,11 @@
 {
- "wersja": "2.4.1",
- "build": 25,
- "plik": "UTH-for-Mac-2.4.1.dmg",
- "sha256": "e8feed1e66f3a76cdd3f7e3f8ddc3d7d7421b873d0cb36c96736c549e543d7df",
+ "wersja": "2.4.2",
+ "build": 26,
+ "plik": "UTH-for-Mac-2.4.2.dmg",
+ "sha256": "00ca9b0a46fd30fbc37af14388f7ee53313112b1c5464950f87a3831c3652e85",
  "macos": "14.0",
  "nowosci": [
-  "Poprawki po próbach na MacBooku: czytelna lista „Co zwalnia Maca” i mniej pytań do macOS w tle."
+  "Remote Control działa z samą aplikacją Claude. Nie trzeba już osobno instalować Claude Code.",
+  "Czytelna lista „Co zwalnia Maca” i mniej pytań do macOS w tle."
  ]
 }
